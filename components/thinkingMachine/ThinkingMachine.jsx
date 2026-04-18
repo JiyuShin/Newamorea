@@ -302,7 +302,7 @@ export default function ThinkingMachine({
                 );
                 nextViewport.zoom = Math.min(nextViewport.zoom, AUTO_FIT_MAX_ZOOM);
                 inst.setViewport(nextViewport, {
-                    duration: 700,
+                    duration: 320,
                     ease: cubicOut,
                 });
             });
